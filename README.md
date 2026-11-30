@@ -7,26 +7,28 @@ This project showcases my skills, projects, and experiences as a Frontend / MERN
 https://vrushali-kokate.github.io/MyPortfolio/
 
 ## 🚀 Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+- HTML5 & CSS3
+- JavaScript & TypeScript
+- React.js & Next.js
+- Tailwind CSS & Bootstrap
+- Node.js & Express.js
+- Firebase & Google Cloud
 - Git & GitHub
 - GitHub Pages (for hosting)
 
 ## 📁 Features
 - Fully responsive design
-- Smooth navigation
-- Project showcase section
+- Smooth navigation with Experience section
+- Featured live production project cards
 - About me & contact information
-- Clean and modern layout
-
+- Clean, modern purple/violet aesthetic
 
 ## 👩‍💻 Author
 **Vrushali Sachin Kokate**  
-Frontend Developer | MERN Stack Learner
+Full-Stack Web Developer | React.js • Next.js • TypeScript • Node.js  
+Software Development Intern at Univolute Tech Global Pvt. Ltd. / Unitary Tech Global  
 
-📧 Email: your-email@example.com  
+📧 Email: Kokatevrushali52@gmail.com  
 📱 LinkedIn: linkedin.com/in/vrushali-kokate-68bb4b316
 
 ---
